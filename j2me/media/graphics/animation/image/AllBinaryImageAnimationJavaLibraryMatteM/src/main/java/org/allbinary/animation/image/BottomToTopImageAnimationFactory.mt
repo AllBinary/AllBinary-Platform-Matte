@@ -1,0 +1,60 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.animation.image
+// jclass BottomToTopImageAnimationFactory extends BaseImageAnimationFactory
+J.BottomToTopImageAnimationFactory__sinit = 0;
+J.BottomToTopImageAnimationFactory__clinit = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    when((J.BottomToTopImageAnimationFactory__sinit != 0)) 0;
+    J.BottomToTopImageAnimationFactory__sinit = 1;
+    J.BaseImageAnimationFactory__clinit();
+    return 0;
+    return 0;
+};
+J.BottomToTopImageAnimationFactory__initFields = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    return 0;
+    return 0;
+};
+J.BottomToTopImageAnimationFactory__init_2 = ::(p1, p2, p3) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_image = 0; @l_l_animationBehaviorFactory = 0;
+    l_l_image = p2;
+    l_l_animationBehaviorFactory = p3;
+    J.BaseImageAnimationFactory__init_7(p1: p1, p2: l_l_image, p3: J.PrimitiveIntUtil__s_getArrayInstance_0(), p4: J.jm_getWidth_0(p1: l_l_image), p5: J.jm_getHeight_0(p1: l_l_image), p6: 0, p7: 0, p8: l_l_animationBehaviorFactory);
+    when((J.jexc != 0)) 0;
+    J.BottomToTopImageAnimationFactory__initFields(p1: p1);
+    return 0;
+    return 0;
+};
+J.BottomToTopImageAnimationFactory__new_2 = ::(p1, p2) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_this = 0;
+    J.BottomToTopImageAnimationFactory__clinit();
+    l_this = J.jnew(p1: J.jcid_BottomToTopImageAnimationFactory, p2: J.jsize_BottomToTopImageAnimationFactory);
+    J.BottomToTopImageAnimationFactory__init_2(p1: l_this, p2: p1, p3: p2);
+    when((J.jexc != 0)) 0;
+    return l_this;
+    return 0;
+};
+J.BottomToTopImageAnimationFactory__m_getInstance_1__pI = ::(p1, p2) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_instanceId = 0; @l_l_scaledImage = 0;
+    l_l_instanceId = p2;
+    l_l_scaledImage = J.jm_createImage_5__hUIIII(p1: J.BottomToTopImageAnimationFactory__uget_animationFactoryImageScaleUtil(p1: p1), p2: J.jm_getImage_0(p1: p1), p3: J.jgetf_width(p1: J.BottomToTopImageAnimationFactory__uget_animationFactoryInitializationVisitor(p1: p1)), p4: J.jgetf_height(p1: J.BottomToTopImageAnimationFactory__uget_animationFactoryInitializationVisitor(p1: p1)), p5: J.jgetf_scaleWidth(p1: J.BottomToTopImageAnimationFactory__uget_scaleProperties(p1: p1)), p6: J.jgetf_scaleHeight(p1: J.BottomToTopImageAnimationFactory__uget_scaleProperties(p1: p1)));
+    when((J.jexc != 0)) 0;
+    return J.BottomToTopImageAnimation__new_2(p1: l_l_scaledImage, p2: J.jm_getOrCreateInstance_0(p1: J.BottomToTopImageAnimationFactory__uget_animationBehaviorFactory(p1: p1)));
+    return 0;
+    return 0;
+};
+

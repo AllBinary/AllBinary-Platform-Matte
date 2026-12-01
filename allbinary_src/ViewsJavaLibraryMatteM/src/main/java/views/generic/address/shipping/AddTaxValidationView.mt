@@ -1,0 +1,207 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.generic.address.shipping
+// jclass AddTaxValidationView extends ShippingAddressView implements ValidationComponentInterface
+// jfield AddTaxValidationView logUtil
+J.AddTaxValidationView__sinit = 0;
+J.AddTaxValidationView__clinit = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    when((J.AddTaxValidationView__sinit != 0)) 0;
+    J.AddTaxValidationView__sinit = 1;
+    J.ShippingAddressView__clinit();
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__initFields = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.AddTaxValidationView__uset_logUtil(p1: p1, p2: J.LogUtil__s_getInstance_0());
+    when((J.jexc != 0)) 0;
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__init_1 = ::(p1, p2) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_transformInfoInterface = 0;
+    l_l_transformInfoInterface = p2;
+    J.ShippingAddressView__init_1(p1: p1, p2: l_l_transformInfoInterface);
+    when((J.jexc != 0)) 0;
+    J.AddTaxValidationView__initFields(p1: p1);
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__new_1 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_this = 0;
+    J.AddTaxValidationView__clinit();
+    l_this = J.jnew(p1: J.jcid_AddTaxValidationView, p2: J.jsize_AddTaxValidationView);
+    J.AddTaxValidationView__init_1(p1: l_this, p2: p1);
+    when((J.jexc != 0)) 0;
+    return l_this;
+    return 0;
+};
+J.AddTaxValidationView__m_isValid_0 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_storeFrontInterface = 0; @l_l_taxInterface = 0; @l_l_billingAddressesEntity = 0; @l_l_streetAddressList = 0; @l_l_size = 0; @l_l_index = 0; @l_jfirst_N75681 = 0; @l_l_aStreetAddress = 0; @l_l_e = 0;
+    for(0, 1) ::{
+        J.AddTaxValidationView__uset_streetAddress(p1: p1, p2: J.StreetAddress__new_1(p1: J.jm_getRequest_0(p1: p1)));
+        when((J.jexc != 0)) 1;
+        l_l_storeFrontInterface = J.StoreFrontFactory__s_getInstance_1__hS(p1: J.jm_getStoreName_0(p1: J.jm_getTransformInfoInterface_0(p1: p1)));
+        when((J.jexc != 0)) 1;
+        l_l_taxInterface = J.jm_getInstance_2__hUO(p1: J.TaxFactory__s_getInstance_0(), p2: J.AddTaxValidationView__uget_abeClientInformation(p1: p1), p3: l_l_storeFrontInterface);
+        when((J.jexc != 0)) 1;
+        when(((if ((l_l_taxInterface == 0)) 1 else 0) != 0)) (jrf = 1);
+        when(((if ((J.jm_isValid_2__hUO(p1: l_l_taxInterface, p2: J.AddTaxValidationView__uget_streetAddress(p1: p1), p3: l_l_storeFrontInterface) == 0)) 1 else 0) != 0)) (jrf = 1);
+        l_l_billingAddressesEntity = J.ShippingAddressesEntity__new_1(p1: J.jm_getUserName_0(p1: J.jm_getWeblisketSession_0(p1: p1)));
+        when((J.jexc != 0)) 1;
+        l_l_streetAddressList = J.jm_get_0(p1: l_l_billingAddressesEntity);
+        when((J.jexc != 0)) 1;
+        when(((if ((l_l_streetAddressList == 0)) 1 else 0) != 0)) (jrf = 1);
+        l_l_size = J.jm_size_0(p1: l_l_streetAddressList);
+        when((J.jexc != 0)) 1;
+        l_l_index = 0;
+        l_jfirst_N75681 = 1;
+        for(0, 1) ::{
+            if ((!(l_jfirst_N75681 != 0))) ::<={
+                l_l_index = J.ji(p1: (l_l_index + 1));
+            };
+            l_jfirst_N75681 = 0;
+            when((!((if ((l_l_index < l_l_size)) 1 else 0) != 0))) 1;
+            l_l_aStreetAddress = J.jm_get_1__hI(p1: l_l_streetAddressList, p2: l_l_index);
+            when((J.jexc != 0)) 1;
+            when(((if ((J.jm_compareTo_1__hU(p1: J.jm_getName_0(p1: l_l_aStreetAddress), p2: J.ShippingAddressData__sget_TAX()) == 0)) 1 else 0) != 0)) (jrf = 1);
+            return 0;
+        };
+        when(jrf != 0) 1;
+        when((J.jexc != 0)) 1;
+        jrv = 1; return (jrf = 1);
+        return 1;
+        return 0;
+    };
+    when(jrf != 0) jrv;
+    jc = if (((J.jexc != 0) && (J.jr_catch(p1: J.jcid_Exception) != 0))) ::<={
+        l_l_e = J.jexc;
+        J.jexc = 0;
+        jc = if ((J.jm_contains_1__hU(p1: J.LogConfigTypes__sget_LOGGING(), p2: J.jgetf_VIEWERROR(p1: J.LogConfigTypeFactory__s_getInstance_0())) != 0)) ::<={
+            J.jm_put_4__hSOSU(p1: J.AddTaxValidationView__uget_logUtil(p1: p1), p2: J.jr_str(p1: J.jr_lit(p1: 'jls_3d7dc30b9b4abc2a')), p3: p1, p4: J.jgetf_IS_VALID(p1: J.AddTaxValidationView__uget_commonStrings(p1: p1)), p5: l_l_e);
+            when((J.jexc != 0)) (jrf = 3);
+            return 0;
+        } else 0;
+        when(jc != 0) jc;
+        return (jrf = 3);
+        return 0;
+    } else 0;
+    when(jc != 0) jrv;
+    when((J.jexc != 0)) 0;
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__m_validationInfo_0 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_stringBuffer = 0; @l_l_storeFrontInterface = 0; @l_l_taxInterface = 0; @l_l_billingAddressesEntity = 0; @l_l_streetAddressList = 0; @l_l_size = 0; @l_l_index = 0; @l_jfirst_N76638 = 0; @l_l_aStreetAddress = 0; @l_l_e = 0;
+    for(0, 1) ::{
+        l_l_stringBuffer = J.StringMaker__new_0();
+        when((J.jexc != 0)) 1;
+        l_l_storeFrontInterface = J.StoreFrontFactory__s_getInstance_1__hS(p1: J.jm_getStoreName_0(p1: J.jm_getTransformInfoInterface_0(p1: p1)));
+        when((J.jexc != 0)) 1;
+        l_l_taxInterface = J.jm_getInstance_2__hUO(p1: J.TaxFactory__s_getInstance_0(), p2: J.AddTaxValidationView__uget_abeClientInformation(p1: p1), p3: l_l_storeFrontInterface);
+        when((J.jexc != 0)) 1;
+        jc = if (((if ((l_l_taxInterface == 0)) 1 else 0) != 0)) ::<={
+            J.jm_append_1__hS(p1: l_l_stringBuffer, p2: J.jr_str(p1: J.jr_lit(p1: 'jls_64b5bcc5b0c3e855')));
+            when((J.jexc != 0)) 1;
+            return 0;
+        } else ::<={
+            jc = if (((if ((J.jm_isValid_2__hUO(p1: l_l_taxInterface, p2: J.AddTaxValidationView__uget_streetAddress(p1: p1), p3: l_l_storeFrontInterface) == 0)) 1 else 0) != 0)) ::<={
+                J.jm_append_1__hS(p1: l_l_stringBuffer, p2: J.jr_str(p1: J.jr_lit(p1: 'jls_1989517dde818423')));
+                when((J.jexc != 0)) 1;
+                return 0;
+            } else 0;
+            when(jc != 0) jc;
+            return 0;
+        };
+        when(jc == 2) 0;
+        when(jc != 0) 1;
+        l_l_billingAddressesEntity = J.ShippingAddressesEntity__new_1(p1: J.jm_getUserName_0(p1: J.jm_getWeblisketSession_0(p1: p1)));
+        when((J.jexc != 0)) 1;
+        l_l_streetAddressList = J.jm_get_0(p1: l_l_billingAddressesEntity);
+        when((J.jexc != 0)) 1;
+        l_l_size = J.jm_size_0(p1: l_l_streetAddressList);
+        when((J.jexc != 0)) 1;
+        l_l_index = 0;
+        l_jfirst_N76638 = 1;
+        for(0, 1) ::{
+            if ((!(l_jfirst_N76638 != 0))) ::<={
+                l_l_index = J.ji(p1: (l_l_index + 1));
+            };
+            l_jfirst_N76638 = 0;
+            when((!((if ((l_l_index < l_l_size)) 1 else 0) != 0))) 1;
+            l_l_aStreetAddress = J.jm_get_1__hI(p1: l_l_streetAddressList, p2: l_l_index);
+            when((J.jexc != 0)) 1;
+            jc = if (((if ((J.jm_compareTo_1__hU(p1: J.jm_getName_0(p1: l_l_aStreetAddress), p2: J.ShippingAddressData__sget_TAX()) == 0)) 1 else 0) != 0)) ::<={
+                J.jm_append_1__hS(p1: l_l_stringBuffer, p2: J.jr_str(p1: J.jr_lit(p1: 'jls_73f1d4b53d5cd4d4')));
+                when((J.jexc != 0)) 1;
+                return 0;
+            } else 0;
+            when(jc == 2) 0;
+            when(jc != 0) 1;
+            return 0;
+        };
+        when((J.jexc != 0)) 1;
+        jrv = J.jm_toString_0(p1: l_l_stringBuffer); return (jrf = 1);
+        return 1;
+        return 0;
+    };
+    when(jrf != 0) jrv;
+    jc = if (((J.jexc != 0) && (J.jr_catch(p1: J.jcid_Exception) != 0))) ::<={
+        l_l_e = J.jexc;
+        J.jexc = 0;
+        jc = if ((J.jm_contains_1__hU(p1: J.LogConfigTypes__sget_LOGGING(), p2: J.jgetf_VIEWERROR(p1: J.LogConfigTypeFactory__s_getInstance_0())) != 0)) ::<={
+            J.jm_put_4__hSOSU(p1: J.AddTaxValidationView__uget_logUtil(p1: p1), p2: J.jr_str(p1: J.jr_lit(p1: 'jls_071abdcccc953723')), p3: p1, p4: J.jr_str(p1: J.jr_lit(p1: 'jls_1b8ca7cb41b8f223')), p5: l_l_e);
+            when((J.jexc != 0)) (jrf = 3);
+            return 0;
+        } else 0;
+        when(jc != 0) jc;
+        jrv = J.jr_str(p1: J.jr_lit(p1: 'jls_064a0017dee3c9f1')); return (jrf = 3);
+        return 0;
+    } else 0;
+    when(jc != 0) jrv;
+    when((J.jexc != 0)) 0;
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__m_toValidationInfoDoc_0 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    return 0;
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__m_toValidationInfoNode_1__pO = ::(p1, p2) {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_l_document = 0;
+    l_l_document = p2;
+    return 0;
+    return 0;
+    return 0;
+};
+J.AddTaxValidationView__m_getTransformInfoInterface_0 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    return J.ShippingAddressView__m_getTransformInfoInterface_0(p1: p1);
+    return 0;
+    return 0;
+};
+// The String literals (UTF-16 code units) of this file
+J.jlsc.jls_3d7dc30b9b4abc2a = [70, 97, 105, 108, 101, 100, 32, 116, 111, 32, 118, 97, 108, 105, 100, 97, 116, 101];
+J.jlsc.jls_64b5bcc5b0c3e855 = [85, 110, 97, 98, 108, 101, 32, 116, 111, 32, 76, 111, 97, 100, 32, 84, 97, 120, 32, 67, 111, 109, 112, 111, 110, 101, 110, 116, 60, 98, 114, 47, 62];
+J.jlsc.jls_1989517dde818423 = [85, 110, 97, 98, 108, 101, 32, 116, 111, 32, 118, 97, 108, 105, 100, 97, 116, 101, 32, 97, 100, 100, 114, 101, 115, 115, 32, 119, 105, 116, 104, 32, 84, 97, 120, 32, 67, 111, 109, 112, 111, 110, 101, 110, 116, 60, 98, 114, 47, 62];
+J.jlsc.jls_73f1d4b53d5cd4d4 = [78, 111, 116, 32, 97, 32, 118, 97, 108, 105, 100, 32, 116, 97, 120, 32, 108, 111, 99, 97, 116, 105, 111, 110, 60, 98, 114, 47, 62];
+J.jlsc.jls_071abdcccc953723 = [70, 97, 105, 108, 101, 100, 32, 116, 111, 32, 99, 114, 101, 97, 116, 101, 32, 118, 97, 108, 105, 100, 97, 116, 101, 73, 110, 102, 111];
+J.jlsc.jls_1b8ca7cb41b8f223 = [118, 97, 108, 105, 100, 97, 116, 105, 111, 110, 73, 110, 102, 111, 40, 41];
+J.jlsc.jls_064a0017dee3c9f1 = [69, 114, 114, 111, 114, 32, 67, 114, 101, 97, 116, 105, 110, 103, 32, 86, 97, 108, 105, 100, 97, 116, 105, 111, 110, 73, 110, 102, 111];
+

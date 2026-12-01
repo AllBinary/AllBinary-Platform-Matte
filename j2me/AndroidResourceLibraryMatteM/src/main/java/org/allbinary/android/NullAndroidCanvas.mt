@@ -1,0 +1,78 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.android
+// jclass NullAndroidCanvas extends Object
+J.NullAndroidCanvas__sinit = 0;
+J.NullAndroidCanvas__sv_NULL_CANVAS = 0;
+J.NullAndroidCanvas__sget_NULL_CANVAS = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.NullAndroidCanvas__clinit();
+    return J.NullAndroidCanvas__sv_NULL_CANVAS;
+    return 0;
+};
+J.NullAndroidCanvas__sset_NULL_CANVAS = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.NullAndroidCanvas__clinit();
+    J.NullAndroidCanvas__sv_NULL_CANVAS = p1;
+    return p1;
+    return 0;
+};
+J.NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = 0;
+J.NullAndroidCanvas__sget_NULL_MEDIA_PLAYER = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.NullAndroidCanvas__clinit();
+    return J.NullAndroidCanvas__sv_NULL_MEDIA_PLAYER;
+    return 0;
+};
+J.NullAndroidCanvas__sset_NULL_MEDIA_PLAYER = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.NullAndroidCanvas__clinit();
+    J.NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = p1;
+    return p1;
+    return 0;
+};
+J.NullAndroidCanvas__clinit = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    when((J.NullAndroidCanvas__sinit != 0)) 0;
+    J.NullAndroidCanvas__sinit = 1;
+    J.Object__clinit();
+    J.NullAndroidCanvas__sv_NULL_CANVAS = J.Canvas__new_0();
+    J.NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = J.MediaPlayer__new_0();
+    return 0;
+    return 0;
+};
+J.NullAndroidCanvas__initFields = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    return 0;
+    return 0;
+};
+J.NullAndroidCanvas__init_0 = ::(p1) {
+    @jc = 0; @jrf = 0; @jrv = 0;
+    J.Object__init_0(p1: p1);
+    when((J.jexc != 0)) 0;
+    return J.NullAndroidCanvas__initFields(p1: p1);
+    return 0;
+};
+J.NullAndroidCanvas__new_0 = ::() {
+    @jc = 0; @jrf = 0; @jrv = 0; @l_this = 0;
+    J.NullAndroidCanvas__clinit();
+    l_this = J.jnew(p1: J.jcid_NullAndroidCanvas, p2: J.jsize_NullAndroidCanvas);
+    J.NullAndroidCanvas__init_0(p1: l_this);
+    when((J.jexc != 0)) 0;
+    return l_this;
+    return 0;
+};
+

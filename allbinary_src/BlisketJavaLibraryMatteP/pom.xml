@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPMatte</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPMatte</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryMatteP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryMatteM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryMatteM</module>        
+
+        <module>../data/DataTableInterfacesMatteM</module>
+        
+        <module>../QueueJavaLibraryMatteM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryMatteM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryMatteM</module>
+
+        <module>../JavaUtilLibraryMatteM</module>
+        <module>../NullInitInfoJavaLibraryMatteM</module>        
+        <module>../InitInfoJavaLibraryMatteM</module>
+        <module>../PreLoaderHttpJavaLibraryMatteM</module>
+        
+        <module>../TagsBaseJavaLibraryMatteM</module>
+        <module>../CustomLoaderJavaLibraryMatteM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryMatteM</module>
+        <module>../logic/data/file/FileJavaLibraryMatteM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryMatteM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryMatteM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryMatteM</module>
+
+        <module>../VisualStyleJavaLibraryMatteM</module>
+
+        <module>../ConfigurationJavaLibraryMatteM</module>
+
+        <module>../VisualTransformBaseJavaLibraryMatteM</module>
+
+        <module>../CategoryBaseJavaLibraryMatteM</module>
+        <module>../CategoryJavaLibraryMatteM</module>
+
+        <module>../UserJavaLibraryMatteM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryMatteM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryMatteM</module>
+        <module>../PaymentGatewayJavaLibraryMatteM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryMatteM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryMatteM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryMatteM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryMatteM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryMatteM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryMatteM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryMatteM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryMatteM</module>
+        <module>../data/EntityVisualTransformJavaLibraryMatteM</module>
+        <module>../data/EntityUserJavaLibraryMatteM</module>
+        <module>../data/EntityWorkflowJavaLibraryMatteM</module>
+
+        <module>../SMTPConfigurationJavaLibraryMatteM</module>
+        <module>../SMTPBaseJavaLibraryMatteM</module>
+
+        <module>../VisualTransformJavaLibraryMatteM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryMatteM</module>
+        <module>../GatewayJavaLibraryMatteM</module>
+        
+        <module>../WorkflowBaseJavaLibraryMatteM</module>
+        <module>../WorkflowJavaLibraryMatteM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryMatteM</module>
+        <module>../BlisketPreVOJavaLibraryMatteM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryMatteM</module>
+
+        <module>../UserCommerceJavaLibraryMatteM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryMatteM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryMatteM</module>
+        <module>../BlisketBaseJavaLibraryMatteM</module>
+
+        <module>../logging/LoggingGAEAllMatteM</module>
+        <module>../BlisketJavaLibraryMatteM</module>
+        
+    </modules>
+
+</project>
+

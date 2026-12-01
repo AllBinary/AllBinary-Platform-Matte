@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMMatte</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMMatte</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryMatteM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryMatteM</module>
+
+        <module>../../../physics/MovementJavaLibraryMatteM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryMatteM</module>
+        <module>../../games/PickupGameJavaLibraryMatteM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryMatteM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryMatteM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryMatteM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryMatteM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryMatteM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryMatteM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryMatteM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryMatteM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryMatteM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryMatteM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryMatteM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryMatteM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryMatteM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryMatteM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryMatteM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryMatteM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryMatteM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryMatteM</module>
+        <module>../../games/CollisionLibraryMatteM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryMatteM</module>
+
+        <module>../../games/PickupLayerJavaLibraryMatteM</module>
+
+        <module>../../games/DamageGameJavaLibraryMatteM</module>
+        <module>../../games/DropJavaLibraryMatteM</module>
+        <module>../../games/WeaponLayerJavaLibraryMatteM</module>
+
+        <module>../../games/CombatGameJavaLibraryMatteM</module>
+        <module>../../games/LifeJavaLibraryMatteM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryMatteM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryMatteM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryMatteM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryMatteM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryMatteM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryMatteM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryMatteM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryMatteM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackMatteP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workmatte/j2me/games/strategy/rts/RTSGameJavaLibraryMatteP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryMatteP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryMatteM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryMatteM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryMatteM</module>
+
+        <module>../../input/TrackingEventJavaLibraryMatteM</module>
+        <module>../../../game/behavior/BehaviorLibraryMatteP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryMatteP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryMatteM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryMatteM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryMatteM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryMatteM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+
