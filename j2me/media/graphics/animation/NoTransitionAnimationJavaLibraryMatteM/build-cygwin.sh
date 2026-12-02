@@ -10,7 +10,12 @@
 # the Matte CLI runs it: it compiles the whole file first (an undefined variable or a syntax error is a "Compile Error"),
 # then the runtime setup, the String literals and every static initializer, then "Matte program initialized". The Matte
 # CLI exits 0 after an error, so an "Unhandled error" or "Compile Error" in the output fails the module, and so does a
-# missing "Matte program initialized" (a scope with too many variables fails silently).
+# missing "Matte program initialized" (a scope with too many variables fails silently). A Java exception a static
+# initializer leaves is reported ("Matte static initializer X__clinit left exception ...", every such line goes to the
+# Maven log) and reset, not a failure (Tier 3, as GNU Awk, Hare and Berry); the final "Matte static initializers run: N
+# (K left an exception)" line must be there, else the module fails. A later function equal to an earlier one up to its
+# p_/l_ names (the microemu ImplFactory register overloads) is dropped by the generator with a note; any other
+# duplicate function still fails.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: matte.exe (a Cygwin build; MATTE in the environment overrides it); flags: the run's timeout in seconds
@@ -123,8 +128,13 @@ errors=$((errors + findings))
 # prints a stray "hi" (a debug printf of its string store), so the marker is found anywhere in a line.
 output="$(timeout "$run_seconds" "$compiler" jprogram.mt < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
-if [ "$status" != "0" ] || echo "$output" | grep -q -E 'Unhandled error|Compile Error|Could not import' || ! echo "$output" | grep -q "Matte program initialized"; then
+echo "$output" | grep -v -E 'Matte static initializer .* left exception ' | head -60
+# Every reported and reset static initializer exception reaches the Maven log (not a failure)
+echo "$output" | grep -E 'Matte static initializer .* left exception '
+if ! echo "$output" | grep -q "Matte static initializers run: "; then
+    echo "Matte run: no final static initializers line"
+fi
+if [ "$status" != "0" ] || echo "$output" | grep -q -E 'Unhandled error|Compile Error|Could not import' || ! echo "$output" | grep -q "Matte static initializers run: " || ! echo "$output" | grep -q "Matte program initialized"; then
     errors=$((errors + 1))
 fi
 if [ "$errors" = "0" ]; then
